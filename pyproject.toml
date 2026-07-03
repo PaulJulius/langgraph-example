@@ -1,0 +1,10 @@
+[project]
+name = "langgraph-example"
+version = "0.1.0"
+description = "A single-file tour of LangGraph's core features: state/reducers, tools, conditional routing, persistence, streaming, and human-in-the-loop."
+requires-python = ">=3.11"
+dependencies = [
+    "langchain-anthropic>=1.4.8",
+    "langgraph>=1.2.7",
+    "python-dotenv>=1.2.2",
+]
